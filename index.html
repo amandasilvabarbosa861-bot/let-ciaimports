@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Letícia Imports – Produtos com Amor</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+        <span class="brand-icon"><i class="bi bi-bag-heart-fill"></i></span>
+        <span class="brand-name">Letícia <span>Imports</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#produtos">Produtos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#beneficios">Benefícios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-pedido" href="#pedidos">
+              <i class="bi bi-bag-plus-fill me-1"></i> Fazer Pedido
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="inicio" class="hero-section d-flex align-items-center">
+    <div class="hero-overlay"></div>
+    <div class="hero-blobs">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    <div class="container position-relative">
+      <div class="row align-items-center">
+        <div class="col-lg-6 hero-text">
+          <span class="hero-badge"><i class="bi bi-stars me-1"></i> Qualidade & Elegância</span>
+          <h1 class="hero-title">Produtos que <span>encantam</span> & chegam até você</h1>
+          <p class="hero-subtitle">
+            Descubra uma curadoria especial de produtos importados com qualidade premium,
+            preços justos e atendimento personalizado. Tudo com muito amor! 💗
+          </p>
+          <div class="hero-btns d-flex flex-wrap gap-3">
+            <a href="#produtos" class="btn btn-hero-primary">
+              <i class="bi bi-grid-3x3-gap-fill me-2"></i>Ver Produtos
+            </a>
+            <a href="#pedidos" class="btn btn-hero-secondary">
+              <i class="bi bi-whatsapp me-2"></i>Fazer Pedido
+            </a>
+          </div>
+          <div class="hero-stats d-flex gap-4 mt-4">
+            <div class="stat-item">
+              <span class="stat-num">500+</span>
+              <span class="stat-label">Clientes felizes</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">200+</span>
+              <span class="stat-label">Produtos</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">5★</span>
+              <span class="stat-label">Avaliação</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 d-none d-lg-flex justify-content-center">
+          <div class="hero-image-wrapper">
+            <div class="hero-card-float card-f1">
+              <i class="bi bi-truck"></i> Entrega Rápida
+            </div>
+            <div class="hero-card-float card-f2">
+              <i class="bi bi-shield-check"></i> 100% Seguro
+            </div>
+            <div class="hero-img-circle">
+              <i class="bi bi-bag-heart-fill hero-big-icon"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SOBRE ===================== -->
+  <section id="sobre" class="sobre-section section-padding">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5">
+          <div class="sobre-visual">
+            <div class="sobre-circle-bg"></div>
+            <div class="sobre-icon-grid">
+              <div class="s-icon"><i class="bi bi-gem"></i></div>
+              <div class="s-icon"><i class="bi bi-heart-fill"></i></div>
+              <div class="s-icon"><i class="bi bi-bag-heart"></i></div>
+              <div class="s-icon"><i class="bi bi-stars"></i></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <span class="section-tag">Quem Somos</span>
+          <h2 class="section-title">Importando <span>qualidade</span> com carinho</h2>
+          <p class="section-text">
+            A <strong>Letícia Imports</strong> nasceu da paixão por produtos bonitos, funcionais e com excelente custo-benefício.
+            Somos especializadas em importar produtos cuidadosamente selecionados para trazer o melhor do mercado internacional até você.
+          </p>
+          <p class="section-text">
+            Cada produto passa pela nossa curadoria rigorosa, garantindo qualidade, autenticidade e beleza.
+            Aqui você encontra variedade, confiança e um atendimento amoroso que faz toda a diferença.
+          </p>
+          <div class="sobre-badges d-flex flex-wrap gap-3 mt-4">
+            <span class="sobre-badge"><i class="bi bi-patch-check-fill me-2"></i>Produtos Originais</span>
+            <span class="sobre-badge"><i class="bi bi-heart-fill me-2"></i>Atendimento Amoroso</span>
+            <span class="sobre-badge"><i class="bi bi-truck me-2"></i>Entrega Garantida</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRODUTOS ===================== -->
+  <section id="produtos" class="produtos-section section-padding">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">Nossos Produtos</span>
+        <h2 class="section-title">O que temos para <span>você</span></h2>
+        <p class="section-subtitle">Produtos selecionados com amor e qualidade para o seu dia a dia</p>
+      </div>
+
+      <div class="row g-4" id="produtos-grid">
+
+        <!-- Card 1 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="produto-card h-100">
+            <div class="produto-img-wrapper">
+              <div class="produto-img-placeholder">
+                <i class="bi bi-handbag-fill"></i>
+              </div>
+              <span class="produto-badge-novo">Novo</span>
+            </div>
+            <div class="produto-body">
+              <h5 class="produto-nome">Bolsa Elegance Premium</h5>
+              <p class="produto-desc">Bolsa importada em couro sintético de alta qualidade, espaçosa e versátil para qualquer ocasião.</p>
+              <div class="produto-preco">R$ 149,90</div>
+              <button class="btn btn-pedir-produto w-100" onclick="pedirProduto('Bolsa Elegance Premium', 'R$ 149,90')">
+                <i class="bi bi-whatsapp me-2"></i>Fazer Pedido
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="produto-card h-100">
+            <div class="produto-img-wrapper">
+              <div class="produto-img-placeholder">
+                <i class="bi bi-watch"></i>
+              </div>
+              <span class="produto-badge-hot">Hot</span>
+            </div>
+            <div class="produto-body">
+              <h5 class="produto-nome">Relógio Rose Gold</h5>
+              <p class="produto-desc">Relógio feminino importado com pulseira ajustável, à prova d'água e design sofisticado.</p>
+              <div class="produto-preco">R$ 189,90</div>
+              <button class="btn btn-pedir-produto w-100" onclick="pedirProduto('Relógio Rose Gold', 'R$ 189,90')">
+                <i class="bi bi-whatsapp me-2"></i>Fazer Pedido
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="produto-card h-100">
+            <div class="produto-img-wrapper">
+              <div class="produto-img-placeholder">
+                <i class="bi bi-brilliance"></i>
+              </div>
+            </div>
+            <div class="produto-body">
+              <h5 class="produto-nome">Kit Skincare Importado</h5>
+              <p class="produto-desc">Kit completo de cuidados com a pele importado, com sérum, hidratante e máscara facial.</p>
+              <div class="produto-preco">R$ 229,90</div>
+              <button class="btn btn-pedir-produto w-100" onclick="pedirProduto('Kit Skincare Importado', 'R$ 229,90')">
+                <i class="bi bi-whatsapp me-2"></i>Fazer Pedido
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="produto-card h-100">
+            <div class="produto-img-wrapper">
+              <div class="produto-img-placeholder">
+                <i class="bi bi-sunglasses"></i>
+              </div>
+              <span class="produto-badge-novo">Novo</span>
+            </div>
+            <div class="produto-body">
+              <h5 class="produto-nome">Óculos Glamour</h5>
+              <p class="produto-desc">Óculos de sol importado com proteção UV400, armação fashion e lentes anti-reflexo.</p>
+              <div class="produto-preco">R$ 99,90</div>
+              <button class="btn btn-pedir-produto w-100" onclick="pedirProduto('Óculos Glamour', 'R$ 99,90')">
+                <i class="bi bi-whatsapp me-2"></i>Fazer Pedido
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="produto-card h-100">
+            <div class="produto-img-wrapper">
+              <div class="produto-img-placeholder">
+                <i class="bi bi-droplet-fill"></i>
+              </div>
+              <span class="produto-badge-hot">Hot</span>
+            </div>
+            <div class="produto-body">
+              <h5 class="produto-nome">Perfume Paris Chic</h5>
+              <p class="produto-desc">Fragrância importada floral e amadeirada, duradoura e sofisticada para usar em qualquer momento.</p>
+              <div class="produto-preco">R$ 259,90</div>
+              <button class="btn btn-pedir-produto w-100" onclick="pedirProduto('Perfume Paris Chic', 'R$ 259,90')">
+                <i class="bi bi-whatsapp me-2"></i>Fazer Pedido
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="produto-card h-100">
+            <div class="produto-img-wrapper">
+              <div class="produto-img-placeholder">
+                <i class="bi bi-gem"></i>
+              </div>
+            </div>
+            <div class="produto-body">
+              <h5 class="produto-nome">Conjunto de Joias</h5>
+              <p class="produto-desc">Conjunto colar + brinco + pulseira banhado a ouro rosé importado, resistente ao suor.</p>
+              <div class="produto-preco">R$ 179,90</div>
+              <button class="btn btn-pedir-produto w-100" onclick="pedirProduto('Conjunto de Joias', 'R$ 179,90')">
+                <i class="bi bi-whatsapp me-2"></i>Fazer Pedido
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BENEFÍCIOS ===================== -->
+  <section id="beneficios" class="beneficios-section section-padding">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">Diferenciais</span>
+        <h2 class="section-title">Por que escolher a <span>Letícia Imports</span>?</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="beneficio-card">
+            <div class="bene-icon"><i class="bi bi-patch-check-fill"></i></div>
+            <h5>Produtos 100% Originais</h5>
+            <p>Todos os produtos são cuidadosamente verificados e garantimos a autenticidade de cada item.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="beneficio-card">
+            <div class="bene-icon"><i class="bi bi-truck-front-fill"></i></div>
+            <h5>Entrega Rápida e Segura</h5>
+            <p>Enviamos para todo o Brasil com rastreamento em tempo real e embalagem segura.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="beneficio-card">
+            <div class="bene-icon"><i class="bi bi-currency-dollar"></i></div>
+            <h5>Preços Justos</h5>
+            <p>Qualidade importada com preços acessíveis. Trabalhamos para caber no seu bolso.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="beneficio-card">
+            <div class="bene-icon"><i class="bi bi-headset"></i></div>
+            <h5>Atendimento Personalizado</h5>
+            <p>Suporte amoroso e atencioso pelo WhatsApp, sempre prontas para te ajudar.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="beneficio-card">
+            <div class="bene-icon"><i class="bi bi-arrow-counterclockwise"></i></div>
+            <h5>Troca Fácil</h5>
+            <p>Política de troca simples e sem burocracia. Sua satisfação é nossa prioridade.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="beneficio-card">
+            <div class="bene-icon"><i class="bi bi-shield-lock-fill"></i></div>
+            <h5>Compra Segura</h5>
+            <p>Pagamento seguro via PIX, cartão ou boleto. Seus dados sempre protegidos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DEPOIMENTOS ===================== -->
+  <section id="depoimentos" class="depoimentos-section section-padding">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">Depoimentos</span>
+        <h2 class="section-title">O que nossas <span>clientes</span> dizem</h2>
+      </div>
+
+      <div id="depoimentosCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <div class="row justify-content-center g-4">
+              <div class="col-md-6 col-lg-4">
+                <div class="depo-card">
+                  <div class="depo-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <p>"Comprei a bolsa e amei! Chegou rápido, bem embalada e super fiel às fotos. Recomendo de olhos fechados!"</p>
+                  <div class="depo-autor">
+                    <div class="depo-avatar">A</div>
+                    <div>
+                      <strong>Ana Paula</strong>
+                      <small>São Paulo, SP</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="depo-card">
+                  <div class="depo-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <p>"O atendimento é incrível! A Letícia me ajudou a escolher o perfume perfeito. Produto chegou cheiroso e lindo 💕"</p>
+                  <div class="depo-autor">
+                    <div class="depo-avatar">M</div>
+                    <div>
+                      <strong>Marina Costa</strong>
+                      <small>Rio de Janeiro, RJ</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4 d-none d-lg-block">
+                <div class="depo-card">
+                  <div class="depo-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></div>
+                  <p>"Já fiz 3 pedidos e sempre fiquei satisfeita. O kit skincare é maravilhoso, minha pele agradece todos os dias!"</p>
+                  <div class="depo-autor">
+                    <div class="depo-avatar">J</div>
+                    <div>
+                      <strong>Juliana Ferreira</strong>
+                      <small>Belo Horizonte, MG</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="row justify-content-center g-4">
+              <div class="col-md-6 col-lg-4">
+                <div class="depo-card">
+                  <div class="depo-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <p>"O relógio é lindo e de excelente qualidade! Já recebi vários elogios. Muito feliz com minha compra!"</p>
+                  <div class="depo-autor">
+                    <div class="depo-avatar">C</div>
+                    <div>
+                      <strong>Carla Mendes</strong>
+                      <small>Curitiba, PR</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="depo-card">
+                  <div class="depo-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <p>"Atendimento top, produto chegou certinho. As joias são lindas e duraram muito mais do que eu esperava! ✨"</p>
+                  <div class="depo-autor">
+                    <div class="depo-avatar">R</div>
+                    <div>
+                      <strong>Renata Alves</strong>
+                      <small>Salvador, BA</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4 d-none d-lg-block">
+                <div class="depo-card">
+                  <div class="depo-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <p>"Super confiável! Recebi exatamente o que pedi, bem embalado e no prazo. Já indiquei para todas as amigas!"</p>
+                  <div class="depo-autor">
+                    <div class="depo-avatar">F</div>
+                    <div>
+                      <strong>Fernanda Lima</strong>
+                      <small>Fortaleza, CE</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="carousel-controls mt-4 d-flex justify-content-center gap-3">
+          <button class="carousel-ctrl-btn" data-bs-target="#depoimentosCarousel" data-bs-slide="prev">
+            <i class="bi bi-chevron-left"></i>
+          </button>
+          <button class="carousel-ctrl-btn" data-bs-target="#depoimentosCarousel" data-bs-slide="next">
+            <i class="bi bi-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTATO ===================== -->
+  <section id="contato" class="contato-section section-padding">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">Fale Conosco</span>
+        <h2 class="section-title">Entre em <span>contato</span></h2>
+        <p class="section-subtitle">Estamos aqui para te atender com muito carinho!</p>
+      </div>
+
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <div class="contato-info">
+            <h5 class="mb-4">Nossas informações</h5>
+
+            <div class="contato-item">
+              <div class="contato-icon"><i class="bi bi-whatsapp"></i></div>
+              <div>
+                <strong>WhatsApp</strong>
+                <p><a href="https://wa.me/5511999999999" target="_blank">(11) 99999-9999</a></p>
+              </div>
+            </div>
+
+            <div class="contato-item">
+              <div class="contato-icon"><i class="bi bi-instagram"></i></div>
+              <div>
+                <strong>Instagram</strong>
+                <p><a href="https://instagram.com/leticiaImports" target="_blank">@leticiaImports</a></p>
+              </div>
+            </div>
+
+            <div class="contato-item">
+              <div class="contato-icon"><i class="bi bi-clock-fill"></i></div>
+              <div>
+                <strong>Horário de Atendimento</strong>
+                <p>Segunda a Sábado: 9h às 20h</p>
+              </div>
+            </div>
+
+            <a href="https://wa.me/5511999999999?text=Olá!%20Vim%20pelo%20site%20e%20quero%20mais%20informações."
+               target="_blank" class="btn btn-wpp-contato mt-3">
+              <i class="bi bi-whatsapp me-2"></i>Falar no WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="contato-form-wrapper">
+            <div class="mb-3">
+              <label class="form-label">Nome completo</label>
+              <input type="text" class="form-control form-rosa" id="contNome" placeholder="Seu nome">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">E-mail</label>
+              <input type="email" class="form-control form-rosa" id="contEmail" placeholder="seu@email.com">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Telefone / WhatsApp</label>
+              <input type="tel" class="form-control form-rosa" id="contTelefone" placeholder="(11) 99999-9999">
+            </div>
+            <div class="mb-4">
+              <label class="form-label">Mensagem</label>
+              <textarea class="form-control form-rosa" id="contMensagem" rows="4" placeholder="Como podemos te ajudar?"></textarea>
+            </div>
+            <button class="btn btn-enviar-wpp w-100" onclick="enviarContatoWhatsApp()">
+              <i class="bi bi-whatsapp me-2"></i>Enviar pelo WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TELA DE PEDIDOS ===================== -->
+  <section id="pedidos" class="pedidos-section section-padding">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">Pedidos</span>
+        <h2 class="section-title">Faça seu <span>pedido</span> agora</h2>
+        <p class="section-subtitle">Preencha o formulário e finalize pelo WhatsApp com facilidade!</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="pedido-form-wrapper">
+
+            <div class="mb-3">
+              <label class="form-label">👤 Nome do cliente *</label>
+              <input type="text" class="form-control form-rosa" id="pedNome" placeholder="Seu nome completo">
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">📦 Produto escolhido *</label>
+              <select class="form-select form-rosa" id="pedProduto">
+                <option value="">Selecione um produto...</option>
+                <option>Bolsa Elegance Premium – R$ 149,90</option>
+                <option>Relógio Rose Gold – R$ 189,90</option>
+                <option>Kit Skincare Importado – R$ 229,90</option>
+                <option>Óculos Glamour – R$ 99,90</option>
+                <option>Perfume Paris Chic – R$ 259,90</option>
+                <option>Conjunto de Joias – R$ 179,90</option>
+                <option>Outro (descrever nas observações)</option>
+              </select>
+            </div>
+
+            <div class="row g-3">
+              <div class="col-md-4 mb-3">
+                <label class="form-label">🔢 Quantidade *</label>
+                <input type="number" class="form-control form-rosa" id="pedQtd" min="1" value="1">
+              </div>
+              <div class="col-md-8 mb-3">
+                <label class="form-label">🎨 Variação (tamanho, cor, modelo)</label>
+                <input type="text" class="form-control form-rosa" id="pedVariacao" placeholder="Ex: Tamanho M, cor rosa">
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">📍 Endereço completo *</label>
+              <textarea class="form-control form-rosa" id="pedEndereco" rows="2" placeholder="Rua, número, bairro, cidade, estado, CEP"></textarea>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">💳 Forma de pagamento *</label>
+              <select class="form-select form-rosa" id="pedPagamento">
+                <option value="">Selecione...</option>
+                <option>PIX</option>
+                <option>Cartão de Crédito</option>
+                <option>Cartão de Débito</option>
+                <option>Boleto Bancário</option>
+                <option>Transferência Bancária</option>
+              </select>
+            </div>
+
+            <div class="mb-4">
+              <label class="form-label">📝 Observações (opcional)</label>
+              <textarea class="form-control form-rosa" id="pedObs" rows="3" placeholder="Algum detalhe especial? Embalagem presente, mensagem no cartão..."></textarea>
+            </div>
+
+            <button class="btn btn-enviar-pedido w-100" onclick="enviarPedidoWhatsApp()">
+              <i class="bi bi-whatsapp me-2"></i>Enviar Pedido pelo WhatsApp
+            </button>
+
+            <p class="text-center mt-3 pedido-note">
+              <i class="bi bi-info-circle me-1"></i>
+              Você será redirecionada para o WhatsApp com sua mensagem já preenchida!
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 py-5">
+        <div class="col-lg-4">
+          <div class="footer-brand d-flex align-items-center gap-2 mb-3">
+            <i class="bi bi-bag-heart-fill"></i>
+            <span>Letícia <strong>Imports</strong></span>
+          </div>
+          <p class="footer-desc">Produtos importados com qualidade, carinho e preço justo. Sua satisfação é nossa missão! 💗</p>
+          <div class="footer-socials d-flex gap-3 mt-3">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-whatsapp"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <h6 class="footer-title">Links Rápidos</h6>
+          <ul class="footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#beneficios">Benefícios</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#pedidos">Fazer Pedido</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <h6 class="footer-title">Contato</h6>
+          <ul class="footer-links">
+            <li><i class="bi bi-whatsapp me-2"></i>(11) 99999-9999</li>
+            <li><i class="bi bi-instagram me-2"></i>@leticiaImports</li>
+            <li><i class="bi bi-clock me-2"></i>Seg-Sáb: 9h às 20h</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Letícia Imports. Todos os direitos reservados. Feito com <i class="bi bi-heart-fill text-danger"></i> no Brasil.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
